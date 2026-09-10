@@ -1,6 +1,6 @@
 # WVP-PRO (GB28181 & ONVIF 双协议分支) 技术全景文档
 
-欢迎查阅 **WVP-PRO** 深度扩展分支的技术全景 Wiki。本项目在原生支持 **GB28181-2016 / 2022** 国标视频协议的基础上，**自研了高性能原生 ONVIF 协议支持**（WS-Discovery 局域网探测、时钟偏斜动态补偿 WS-Security、Profile 码流解析、ZLM 自动拉流接管与 PTZ 云台坐标归一化控制），并实现了 **Docker All-in-One 多架构一体化镜像极速交付**。
+欢迎查阅 **WVP-PRO** 深度扩展分支的技术全景 Wiki。本项目在原生支持 **GB28181-2016 / 2022** 国标视频协议的基础上，**自研了高性能原生 ONVIF 协议支持**（WS-Discovery 局域网探测、时钟偏斜动态补偿 WS-Security、Profile 码流解析、ZLM 自动拉流接管与 PTZ 云台坐标归一化控制），并实现了 **Docker All-in-One 多架构一体化镜像极速交付（约300MB）**。
 
 ---
 
@@ -126,5 +126,5 @@ docker run -d \
 ## 🤝 参与维护与反馈
 
 - **GitHub Issues**：[提交 Bug 报告或功能建议](https://github.com/TREYWANGCQU/wvp-GB28181-pro/issues)
-- **分支维护团队**：y.wang@reaticle.com
-- **原版开源项目**：感谢 648540858 等前辈对于 WVP-PRO 核心架构做出的卓越贡献！
+- **分支维护人**：y.wang@reaticle.com
+- **原版开源项目**：感谢 648540858 、夏楚等前辈对于 WVP-PRO 核心架构做出的卓越贡献！
